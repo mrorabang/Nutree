@@ -102,7 +102,7 @@ class TdeeCalculator {
     required double waistCm,
     double? hipCm,
   }) {
-    final log10 = (double x) => math.log(math.max(x, 1.0)) / math.ln10;
+    double log10(double x) => math.log(math.max(x, 1.0)) / math.ln10;
     if (sex == Sex.male) {
       final diff = math.max(waistCm - neckCm, 5.0);
       final denom =

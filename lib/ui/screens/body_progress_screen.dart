@@ -249,7 +249,7 @@ class _BodyProgressScreenState extends State<BodyProgressScreen> {
                             Image.file(
                               File(ph.imagePath),
                               fit: BoxFit.cover,
-                              errorBuilder: (_, __, ___) => Container(
+                              errorBuilder: (_, _, _) => Container(
                                 color: NutreeColors.surfaceMuted,
                                 child: const Icon(Icons.broken_image_outlined),
                               ),
@@ -372,7 +372,7 @@ class _BodyProgressScreenState extends State<BodyProgressScreen> {
                     Image.asset(
                       'assets/images/body_scan/woman_day_one.webp',
                       height: 80,
-                      errorBuilder: (_, __, ___) =>
+                      errorBuilder: (_, _, _) =>
                           const Icon(Icons.person_outline, size: 42),
                     ),
                     const SizedBox(height: 6),

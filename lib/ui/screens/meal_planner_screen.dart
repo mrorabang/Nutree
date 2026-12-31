@@ -228,6 +228,8 @@ class _MealPlannerScreenState extends State<MealPlannerScreen> {
                         }
                         if (ctx.mounted) {
                           Navigator.pop(ctx);
+                        }
+                        if (mounted) {
                           ScaffoldMessenger.of(context).showSnackBar(
                             const SnackBar(
                                 content:
@@ -259,6 +261,8 @@ class _MealPlannerScreenState extends State<MealPlannerScreen> {
                         );
                         if (ctx.mounted) {
                           Navigator.pop(ctx);
+                        }
+                        if (mounted) {
                           ScaffoldMessenger.of(context).showSnackBar(
                             SnackBar(content: Text('Đã ghi "${r.title}"')),
                           );

@@ -235,7 +235,7 @@ class FitnessScreen extends StatelessWidget {
                   Image.asset(
                     'assets/images/sleep/moon-icon.png',
                     height: 30,
-                    errorBuilder: (_, __, ___) =>
+                    errorBuilder: (_, _, _) =>
                         const Icon(Icons.bedtime, color: NutreeColors.forest),
                   ),
                   const SizedBox(width: 8),
@@ -448,7 +448,7 @@ class FitnessScreen extends StatelessWidget {
                     Image.asset(
                       'assets/images/progress/score-protein.png',
                       height: 22,
-                      errorBuilder: (_, __, ___) =>
+                      errorBuilder: (_, _, _) =>
                           const Icon(Icons.egg_outlined, size: 20),
                     ),
                     const SizedBox(width: 8),
@@ -542,7 +542,7 @@ class FitnessScreen extends StatelessWidget {
                             Image.asset(
                               'assets/images/sleep/moon-icon.png',
                               height: 24,
-                              errorBuilder: (_, __, ___) => const Icon(
+                              errorBuilder: (_, _, _) => const Icon(
                                   Icons.bedtime,
                                   color: NutreeColors.forest),
                             ),

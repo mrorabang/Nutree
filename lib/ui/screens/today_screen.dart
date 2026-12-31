@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
+import '../../core/tdee_calculator.dart';
 import '../../models/nutrition_models.dart';
 import '../../state/app_controller.dart';
 import '../theme/nutree_theme.dart';
@@ -60,7 +61,7 @@ class _TodayScreenState extends State<TodayScreen> {
                 Image.asset(
                   'assets/images/common/home-header-logo.png',
                   height: 30,
-                  errorBuilder: (_, __, ___) => const Icon(
+                  errorBuilder: (_, _, _) => const Icon(
                     Icons.eco,
                     color: NutreeColors.forest,
                     size: 28,
@@ -97,7 +98,7 @@ class _TodayScreenState extends State<TodayScreen> {
                         Image.asset(
                           'assets/images/progress/streak-flame-orange.png',
                           height: 18,
-                          errorBuilder: (_, __, ___) => const Icon(
+                          errorBuilder: (_, _, _) => const Icon(
                             Icons.local_fire_department,
                             size: 18,
                             color: NutreeColors.protein,
@@ -642,7 +643,7 @@ class _TodayScreenState extends State<TodayScreen> {
           Image.asset(
             'assets/images/vacation/vacation-umbrella.png',
             height: 82,
-            errorBuilder: (_, __, ___) => const Icon(
+            errorBuilder: (_, _, _) => const Icon(
               Icons.beach_access,
               size: 54,
               color: NutreeColors.teal,
@@ -909,7 +910,7 @@ class _TodayScreenState extends State<TodayScreen> {
               child: ListView.separated(
                 scrollDirection: Axis.horizontal,
                 itemCount: items.length,
-                separatorBuilder: (_, __) => const SizedBox(width: 14),
+                separatorBuilder: (_, _) => const SizedBox(width: 14),
                 itemBuilder: (_, idx) {
                   final s = items[idx];
                   final isTaken = s.id != null && taken.contains(s.id);
@@ -943,7 +944,7 @@ class _TodayScreenState extends State<TodayScreen> {
                                 child: Image.asset(
                                   'assets/images/supplements/illo_supplement.png',
                                   fit: BoxFit.contain,
-                                  errorBuilder: (_, __, ___) => const Icon(
+                                  errorBuilder: (_, _, _) => const Icon(
                                     Icons.medication_outlined,
                                     color: NutreeColors.forest,
                                   ),

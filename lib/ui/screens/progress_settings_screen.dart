@@ -112,7 +112,7 @@ class TrendsScreen extends StatelessWidget {
                         Image.asset(
                           'assets/images/body_scan/woman_day_one.webp',
                           height: 68,
-                          errorBuilder: (_, __, ___) => const Icon(
+                          errorBuilder: (_, _, _) => const Icon(
                             Icons.accessibility_new,
                             size: 46,
                             color: NutreeColors.teal,
@@ -168,7 +168,7 @@ class TrendsScreen extends StatelessWidget {
                     Image.asset(
                       'assets/images/trends/tape.png',
                       height: 20,
-                      errorBuilder: (_, __, ___) => const Icon(
+                      errorBuilder: (_, _, _) => const Icon(
                           Icons.straighten,
                           size: 20,
                           color: NutreeColors.teal),
@@ -422,7 +422,7 @@ class TrendsScreen extends StatelessWidget {
             Image.file(
               File(photo.imagePath),
               fit: BoxFit.cover,
-              errorBuilder: (_, __, ___) =>
+              errorBuilder: (_, _, _) =>
                   Container(color: NutreeColors.surfaceSoft),
             ),
             Positioned(
@@ -673,7 +673,7 @@ class _ProfileSettingsScreenState extends State<ProfileSettingsScreen> {
                   Image.asset(
                     'assets/images/vacation/vacation-umbrella.png',
                     height: 34,
-                    errorBuilder: (_, __, ___) =>
+                    errorBuilder: (_, _, _) =>
                         const Icon(Icons.beach_access),
                   ),
                   const SizedBox(width: 10),

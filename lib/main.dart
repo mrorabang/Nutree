@@ -226,7 +226,7 @@ class _HomeShellState extends State<_HomeShell> {
                           Image.asset(
                             'assets/images/common/notification-avatar.png',
                             height: 18,
-                            errorBuilder: (_, __, ___) => const Icon(
+                            errorBuilder: (_, _, _) => const Icon(
                               Icons.eco,
                               size: 18,
                               color: NutreeColors.teal,

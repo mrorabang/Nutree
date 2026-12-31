@@ -133,7 +133,7 @@ class WeeklyRecapScreen extends StatelessWidget {
                       Image.asset(
                         b.assetPath,
                         height: 68,
-                        errorBuilder: (_, __, ___) => const Icon(
+                        errorBuilder: (_, _, _) => const Icon(
                             Icons.emoji_events,
                             size: 48,
                             color: NutreeColors.fat),

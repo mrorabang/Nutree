@@ -200,7 +200,7 @@ class _MenuScanSheetState extends State<_MenuScanSheet> {
               Expanded(
                 child: ListView.separated(
                   itemCount: _dishes.length,
-                  separatorBuilder: (_, __) => const SizedBox(height: 10),
+                  separatorBuilder: (_, _) => const SizedBox(height: 10),
                   itemBuilder: (context, idx) {
                     final d = _dishes[idx];
                     final isOver = d.calories > remainCal;

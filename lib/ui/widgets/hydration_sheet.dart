@@ -343,7 +343,7 @@ class _HydrationSheet extends StatelessWidget {
                         child: Image.asset(
                           d.asset,
                           fit: BoxFit.contain,
-                          errorBuilder: (_, __, ___) => const Icon(
+                          errorBuilder: (_, _, _) => const Icon(
                               Icons.local_drink,
                               color: NutreeColors.water),
                         ),
